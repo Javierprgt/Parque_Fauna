@@ -1,7 +1,4 @@
-classDiagram
-    direction TB
-
-    class Volador {
+class Volador {
         <<interface>>
         +volar()
     }
